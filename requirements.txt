@@ -1,0 +1,11 @@
+requests
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+vaderSentiment
+wordcloud
+openpyxl
+jupyterlab
